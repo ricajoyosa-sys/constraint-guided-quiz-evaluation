@@ -1,0 +1,2 @@
+# Planned dependencies: scikit-learn, scipy, streamlit.
+# Add verified, pinned versions after selecting and testing the environment.
